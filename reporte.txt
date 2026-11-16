@@ -1,10 +1,10 @@
 📊 CeSJ — Reporte semanal
 ────────────────────────────────────────
-Fecha: 2026-11-09 10:32:59
+Fecha: 2026-11-16 10:19:26
 
-📊 26 categorías | 330 subcategorías | 54732 anuncios totales
+📊 26 categorías | 330 subcategorías | 54698 anuncios totales
 
 Estado: 🔄 Actualizado
-📉 -197 anuncios totales
+📉 -34 anuncios totales
 
 — reporte generado automáticamente
